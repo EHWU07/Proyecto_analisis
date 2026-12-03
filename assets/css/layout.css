@@ -8,14 +8,14 @@
 .demo-label { color: #d1e0e8; font-size: 13px; }
 .session-link { text-decoration: none; border: 1px solid #8da5b5; border-radius: 6px; padding: 7px 12px; font-size: 14px; white-space: nowrap; }
 .session-link:hover { background: var(--primary); }
-.menu-toggle { display: none; border: 1px solid #8da5b5; background: transparent; color: white; border-radius: 5px; font-size: 20px; cursor: pointer; padding: 4px 10px; }
+.menu-toggle { display: none; border: 1px solid #9a70e7; background: transparent; color: white; border-radius: 5px; font-size: 20px; cursor: pointer; padding: 4px 10px; }
 .app-layout { display: grid; grid-template-columns: var(--sidebar-width) minmax(0, 1fr); flex: 1; min-height: 0; }
 .sidebar { background: var(--surface); border-right: 1px solid var(--border); padding: 22px 14px; }
 .nav-group { margin-top: 21px; }
 .nav-group-title { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; margin: 0 10px 6px; }
 .sidebar a { display: block; text-decoration: none; font-size: 14px; padding: 8px 11px; margin: 2px 0; border-radius: 6px; line-height: 1.35; }
 .sidebar a:hover { background: #eef3f6; }
-.sidebar a[aria-current="page"] { background: #e1eff0; color: #12565c; font-weight: 700; box-shadow: inset 3px 0 var(--accent); }
+.sidebar a[aria-current="page"] { background: #e1eff0; color: #7b2dbb; font-weight: 700; box-shadow: inset 3px 0 var(--accent); }
 .main-content { min-width: 0; padding: 40px clamp(24px, 4vw, 60px); }
 .view { max-width: 1040px; margin: 0 auto; }
 .eyebrow { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .075em; text-transform: uppercase; margin: 0 0 10px; }

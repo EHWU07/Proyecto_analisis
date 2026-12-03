@@ -18,3 +18,16 @@
     .site-header, .site-footer { flex-shrink: 0; }
     .sidebar, .main-content { overflow-y: auto; min-height: 0; }
 }
+
+/* Persona 4: formularios y tablas adaptables. */
+@media (max-width: 1000px) { :root { --sidebar-width: 235px; } .main-content { padding: 26px 24px; } }
+@media (max-width: 760px) {
+    .main-content { padding: 22px 14px; }
+    .form-grid { grid-template-columns: minmax(0,1fr); }
+    .dataset { padding: 13px; }
+    .toolbar > .campo { flex: 1 1 140px; }
+    .operacion { flex: 1 1 145px; }
+    .site-header { flex-wrap: wrap; }
+    .header-actions { gap: 8px; }
+}
+@media (max-width: 380px) { .brand small { display: none; } .site-header { gap: 6px; } .header-actions { margin-left: 0; } }

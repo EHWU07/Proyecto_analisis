@@ -1,3 +1,5 @@
+import { iniciarModulo } from './modulos/interfaz.js';
+
 export function crearVistaContenido(contenedor) {
     function mostrarMensaje(mensaje, rol) {
         const texto = document.createElement('p');
@@ -13,6 +15,7 @@ export function crearVistaContenido(contenedor) {
         mostrar(html, enfocar) {
             // HTML estático del repositorio, nunca datos ingresados por usuarios.
             contenedor.innerHTML = html;
+            iniciarModulo(contenedor);
             contenedor.setAttribute('aria-busy', 'false');
             const titulo = contenedor.querySelector('h1');
             if (titulo) {

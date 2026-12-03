@@ -1,4 +1,4 @@
-/* Estilos provisionales: Persona 2 puede reemplazar estos componentes. */
+/* Componentes visuales compartidos por las interfaces. */
 .module-placeholder { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
 .module-placeholder p { margin: 0 0 18px; }
 .quick-links { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -6,3 +6,49 @@
 .button:hover { background: var(--primary-dark); color: white; }
 .button-secondary { background: white; color: var(--primary); border-color: #a6b7c3; }
 .prototype-note { font-size: 13px; color: var(--muted); margin-top: 20px; }
+
+/* Persona 2: componentes de los módulos y formularios. */
+button, input, select, textarea { font: inherit; }
+.button { cursor: pointer; }
+.button-small { padding: 5px 9px; font-size: 12px; white-space: nowrap; }
+.operaciones { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.operacion { border: 1px solid var(--border); background: white; color: var(--primary); padding: 9px 13px; border-radius: 7px; font-size: 14px; cursor: pointer; text-align: left; }
+.operacion[aria-pressed="true"] { background: var(--primary); color: white; border-color: var(--primary); }
+.panel-operacion { display: grid; gap: 18px; }
+.panel-titulo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.panel-titulo h2 { margin: 0; }
+.hu-id { color: var(--accent); font-size: 12px; font-weight: 700; background: #e1eff0; padding: 4px 8px; border-radius: 5px; }
+.hu-detalle { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font-size: 14px; }
+.hu-detalle summary { cursor: pointer; color: var(--primary); font-weight: 600; }
+.criterio { padding: 12px 0; border-top: 1px solid var(--border); }
+.criterio p { margin: 5px 0; }
+.dataset { min-width: 0; background: white; border: 1px solid var(--border); border-radius: 12px; padding: 20px; box-shadow: 0 3px 14px #102b4108; }
+.toolbar { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.toolbar h3 { width: 100%; margin: 0; font-size: 18px; }
+.campo { display: grid; gap: 5px; min-width: 0; color: var(--text); font-size: 13px; font-weight: 600; }
+.campo input, .campo select, .campo textarea { border: 1px solid #a9bbc7; border-radius: 6px; color: var(--text); background: white; padding: 9px 10px; min-width: 0; width: 100%; font-weight: 400; }
+.campo textarea { min-height: 90px; resize: vertical; }
+.campo :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.form-host:not(:empty) { padding: 16px; margin-bottom: 18px; background: #f5f8fa; border: 1px solid var(--border); border-radius: 8px; }
+.form-host h3 { margin: 0 0 12px; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.form-actions { grid-column: 1/-1; display: flex; gap: 8px; flex-wrap: wrap; }
+.resumen { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 10px 0; }
+.table-scroll { overflow-x: auto; max-width: 100%; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.data-table th { text-align: left; background: #edf3f7; color: var(--primary); font-weight: 700; }
+.data-table th, .data-table td { padding: 11px 10px; border-bottom: 1px solid var(--border); vertical-align: top; overflow-wrap: anywhere; }
+.data-table td { min-width: 86px; }
+.acciones-fila { display: flex; flex-wrap: wrap; gap: 5px; }
+.aviso { padding: 12px 14px; border-radius: 7px; border: 1px solid; font-size: 14px; }
+.aviso-ok { background: #e8f4ef; color: #225c41; border-color: #b5d9c6; }
+.aviso-error { background: #fff1ee; color: #932e23; border-color: #e5b9b2; }
+.ficha { display: grid; grid-template-columns: minmax(100px,1fr) 2fr; gap: 8px; }
+.ficha dt { font-weight: 600; }.ficha dd { margin: 0; overflow-wrap: anywhere; }
+.indicadores { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 10px; margin-bottom: 15px; }
+.indicador { display: grid; gap: 5px; border: 1px solid var(--border); background: #f5f8fa; padding: 13px; border-radius: 8px; }
+.indicador span { color: var(--muted); font-size: 13px; }.indicador strong { font-size: 24px; color: var(--primary); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.panel-operacion > .form-grid { max-width: 680px; background: white; border: 1px solid var(--border); padding: 20px; border-radius: 12px; }
+.panel-operacion > .form-grid > .button { grid-column: 1/-1; justify-self: start; }
+.dataset > .form-grid { margin-bottom: 18px; }

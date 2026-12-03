@@ -71,7 +71,7 @@ export const gruposNavegacion = [
             {
                 "id": "tramites",
                 "nombre": "Trámites institucionales",
-                "vista": "views/modules/tramites/transmites.html"
+                "vista": "views/modules/tramites/tramites.html"
             },
             {
                 "id": "instalaciones",
@@ -116,7 +116,7 @@ export const gruposNavegacion = [
             {
                 "id": "respaldos",
                 "nombre": "Respaldo y recuperación",
-                "vista": "views/modules/respaldos/respaldos.html"
+                "vista": "views/modules/respaldos/respaldo.html"
             },
             {
                 "id": "auditoria",
