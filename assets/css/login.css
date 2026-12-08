@@ -1,0 +1,48 @@
+.login-page {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    color: #262626;
+    background: #f3f6f8;
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.login-main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 32px 18px;
+}
+.login-card {
+    width: min(100%, 450px);
+    border: 1px solid #e0d8d3;
+    border-top: 5px solid #c62828;
+    border-radius: 14px;
+    padding: clamp(22px, 5vw, 36px);
+    background: white;
+    box-shadow: 0 12px 36px rgba(70, 30, 20, .09);
+}
+.login-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 25px; }
+.login-brand img { width: 72px; height: 72px; object-fit: contain; border-radius: 8px; flex-shrink: 0; }
+.login-brand strong { font-size: 19px; color: #b71c1c; }
+.login-brand p { margin: 2px 0 0; font-size: 13px; color: #546575; }
+.login-card h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.2; }
+.login-description { margin: 0 0 22px; color: #546575; font-size: 14px; }
+#login-form { display: grid; gap: 8px; }
+#login-form label { font-size: 14px; font-weight: 600; }
+#login-form input { width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid #aeb6bd; border-radius: 6px; font: inherit; font-size: 14px; background: white; color: #262626; }
+#login-form > input { margin-bottom: 8px; }
+.password-field { display: flex; gap: 6px; }
+#mostrar-contrasena { border: 1px solid #aeb6bd; border-radius: 6px; background: white; color: #b71c1c; font: inherit; font-size: 13px; padding: 0 10px; cursor: pointer; }
+.login-submit { margin-top: 12px; border: 0; border-radius: 7px; background: #c62828; color: white; font: inherit; font-weight: 650; padding: 12px; cursor: pointer; }
+.login-submit:hover { background: #9d1818; }
+#login-form :focus-visible { outline: 3px solid #c75a12; outline-offset: 2px; }
+.login-error { margin: 5px 0 0; color: #991b1b; font-size: 14px; }
+.login-demo { margin-top: 22px; padding: 12px 14px; border: 1px solid #efd5c3; border-radius: 7px; background: #fff7ed; font-size: 13px; color: #663516; overflow-wrap: anywhere; }
+.login-demo p { margin: 5px 0 0; }
+.login-footer { padding: 14px 18px; text-align: center; background: linear-gradient(90deg, #b71c1c, #b94300); color: white; font-size: 12px; }
+@media (max-width: 380px) {
+    .login-main { padding: 18px 12px; }
+    .login-brand img { width: 56px; height: 56px; }
+    .login-brand strong { font-size: 16px; }
+}

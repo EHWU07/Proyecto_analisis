@@ -1,0 +1,13 @@
+/* Navegación compacta y operaciones agrupadas. Conserva la paleta existente. */
+.menu-grupo { margin: 5px 0; }
+.menu-grupo summary { cursor: pointer; padding: 11px 10px; border-radius: 6px; font-size: 14px; font-weight: 600; color: var(--text); }
+.menu-grupo summary:hover { background: #f6f6f6; }
+.menu-grupo[open] summary { color: var(--primary); }
+.menu-grupo a { margin-left: 14px; }
+.menu-inicio { margin-bottom: 8px; }
+.operaciones[hidden] { display: none; }
+.operaciones > .campo { width: min(100%, 340px); }
+.filtro-simple { display: flex; flex-direction: row; align-items: center; align-self: center; gap: 7px; }
+.filtro-simple input { width: auto; accent-color: var(--primary); }
+.acciones-selector { max-width: 100%; padding: 6px 8px; color: var(--primary); border: 1px solid var(--border); border-radius: 6px; background: var(--surface); font-size: 13px; cursor: pointer; }
+@media (max-width: 760px) { .menu-grupo summary { padding: 12px 10px; } .filtro-simple { flex: 1 1 100%; } }

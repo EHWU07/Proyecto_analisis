@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | Liceo Magallanes</title>
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <script type="module" src="assets/js/login.js"></script>
+</head>
+<body class="login-page">
+    <main class="login-main">
+        <section class="login-card" aria-labelledby="login-title">
+            <div class="login-brand">
+                <img src="assets/images/logo-login.webp" alt="Escudo del Liceo Magallanes" width="80" height="80">
+                <div>
+                    <strong>Liceo Magallanes</strong>
+                    <p>Sistema integral de gestión</p>
+                </div>
+            </div>
+            <h1 id="login-title">Iniciar sesión</h1>
+            <p class="login-description">Ingrese sus datos de demostración para acceder al panel institucional.</p>
+            <form id="login-form">
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" placeholder="usuario@example.com" autocomplete="off" required>
+                <label for="contrasena">Contraseña</label>
+                <div class="password-field">
+                    <input id="contrasena" name="contrasena" type="password" placeholder="Contraseña de prueba" autocomplete="off" required>
+                    <button id="mostrar-contrasena" type="button" aria-controls="contrasena" aria-pressed="false">Mostrar</button>
+                </div>
+                <p id="login-error" class="login-error" role="alert" hidden></p>
+                <button class="login-submit" type="submit">Iniciar sesión</button>
+            </form>
+            <div class="login-demo">
+                <strong>Acceso de demostración</strong>
+                <p>Correo: demo@example.com<br>Contraseña: Demo2026</p>
+                <p>No utilice credenciales reales. No se realiza autenticación ni se guardan contraseñas.</p>
+            </div>
+            <noscript>Active JavaScript para utilizar el prototipo.</noscript>
+        </section>
+    </main>
+    <footer class="login-footer">Liceo Magallanes · Prototipo académico · 2026</footer>
+</body>
+</html>

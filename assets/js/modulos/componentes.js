@@ -40,7 +40,14 @@ export function tabla(fields, filas, acciones = []) {
         for (const f of fields) tr.insertCell().textContent = fila[f.label] || '—';
         if (acciones.length) {
             const celda = tr.insertCell(); const grupo = elemento('div', 'acciones-fila');
-            for (const a of acciones) grupo.append(boton(a.label, () => a.run(fila), 'button button-small button-secondary'));
+            if (acciones.length > 2) {
+                const selector = elemento('select','acciones-selector');
+                selector.setAttribute('aria-label','Acciones del registro');
+                const inicial = elemento('option','','Acciones…'); inicial.value=''; selector.append(inicial);
+                acciones.forEach((a,i)=>{const opcion=elemento('option','',a.label); opcion.value=String(i); selector.append(opcion);});
+                selector.addEventListener('change',()=>{const i=selector.value; selector.value=''; if(i!=='') acciones[Number(i)].run(fila);});
+                grupo.append(selector);
+            } else for (const a of acciones) grupo.append(boton(a.label, () => a.run(fila), 'button button-small button-secondary'));
             celda.append(grupo);
         }
     }

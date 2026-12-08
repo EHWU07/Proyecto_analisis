@@ -15,7 +15,7 @@ export const gruposNavegacion = [
         "rutas": [
             {
                 "id": "inicio-sesion",
-                "nombre": "Inicio de sesión",
+                "nombre": "Usuarios y permisos",
                 "vista": "views/modules/inicio-sesion/inicioSesion.html"
             },
             {
