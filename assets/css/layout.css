@@ -6,9 +6,9 @@
 .brand small { font-size: 12px; color: #d1e0e8; margin-top: 2px; }
 .header-actions { display: flex; align-items: center; gap: 20px; margin-left: auto; }
 .demo-label { color: #d1e0e8; font-size: 13px; }
-.session-link { text-decoration: none; border: 1px solid #8da5b5; border-radius: 6px; padding: 7px 12px; font-size: 14px; white-space: nowrap; }
+.session-link { text-decoration: none; border: 1px solid #bcc2da; border-radius: 6px; padding: 7px 12px; font-size: 14px; white-space: nowrap; }
 .session-link:hover { background: var(--primary); }
-.menu-toggle { display: none; border: 1px solid #9a70e7; background: transparent; color: white; border-radius: 5px; font-size: 20px; cursor: pointer; padding: 4px 10px; }
+.menu-toggle { display: none; border: 1px solid #d35050; background: transparent; color: white; border-radius: 5px; font-size: 20px; cursor: pointer; padding: 4px 10px; }
 .app-layout { display: grid; grid-template-columns: var(--sidebar-width) minmax(0, 1fr); flex: 1; min-height: 0; }
 .sidebar { background: var(--surface); border-right: 1px solid var(--border); padding: 22px 14px; }
 .nav-group { margin-top: 21px; }
@@ -26,3 +26,44 @@ h2 { margin: 0 0 8px; font-size: 20px; }
 
 /* Los contenedores temporales no alteran la distribución del layout. */
 #encabezado, #barra-lateral, #pie-pagina { display: contents; }
+
+
+/* Colores institucionales del encabezado y pie de página */
+
+.site-header,
+.site-footer {
+    background: linear-gradient(90deg, #e43333, #df6727);
+    color: #ffffff;
+}
+
+/* Logo institucional */
+
+.brand-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: #ffffff;
+    padding: 3px;
+}
+
+/* Texto del encabezado */
+
+.brand,
+.brand strong,
+.brand small,
+.demo-label {
+    color: #ffffff;
+}
+
+/* Botón de acceso y salida */
+
+.session-link {
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background-color: transparent;
+}
+
+.session-link:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}

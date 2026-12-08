@@ -52,3 +52,88 @@ button, input, select, textarea { font: inherit; }
 .panel-operacion > .form-grid { max-width: 680px; background: white; border: 1px solid var(--border); padding: 20px; border-radius: 12px; }
 .panel-operacion > .form-grid > .button { grid-column: 1/-1; justify-self: start; }
 .dataset > .form-grid { margin-bottom: 18px; }
+.brand-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: #ffffff;
+    padding: 3px;
+}
+
+
+/* Botones principales */
+
+.button {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+.button:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: #ffffff;
+}
+
+/* Botones secundarios */
+
+.button-secondary {
+    background: #ffffff;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.button-secondary:hover {
+    background: #fff3e0;
+    color: var(--primary-dark);
+}
+
+/* Botones de operaciones */
+
+.operacion {
+    background: #ffffff;
+    color: var(--primary);
+    border-color: var(--border);
+}
+
+.operacion:hover {
+    background: #fff3e0;
+}
+
+.operacion[aria-pressed="true"] {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+/* Menú lateral */
+
+.sidebar a:hover {
+    background: #fff3e0;
+    color: var(--primary-dark);
+}
+
+.sidebar a[aria-current="page"] {
+    background: #ffebee;
+    color: var(--primary-dark);
+    box-shadow: inset 3px 0 var(--primary);
+}
+
+/* Tarjetas de indicadores */
+
+.indicador {
+    background: #fffaf5;
+    border-color: #efd5c3;
+}
+
+.indicador strong {
+    color: var(--primary);
+}
+
+/* Encabezados de tablas */
+
+.data-table th {
+    background: #fff3e0;
+    color: var(--primary-dark);
+}

@@ -1,11 +1,15 @@
+
 :root {
-    --primary: #a14af1;
-    --primary-dark: #5802bb;
-    --accent: #4824cc;
+    --primary: #c24343;
+    --primary-dark: #bb3636;
+    --accent: #E65100;
+
     --surface: #ffffff;
     --background: #f3f6f8;
-    --text: #15013a;
-    --muted: #827d94;
-    --border: #c4def1;
+
+    --text: #262626;
+    --muted: #6b7280;
+    --border: #e0d8d3;
+
     --sidebar-width: 280px;
 }
